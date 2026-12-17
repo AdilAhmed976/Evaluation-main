@@ -362,7 +362,7 @@ export const ConversationView = ({ chat }: { chat: ChatSummary }) => {
 													<MoreVertical className='h-4 w-4' />
 												</button>
 											</DropdownMenuTrigger>
-											<DropdownMenuContent align='end' side='top' className='w-32 rounded-xl border-gray-200 p-1 shadow-lg'>
+											<DropdownMenuContent align='start' side='top' className='w-32 rounded-xl border-gray-200 p-1 shadow-lg'>
 												<DropdownMenuItem onSelect={() => startEditing(msg)} className='cursor-pointer gap-2 rounded-lg px-2.5 py-1.5 text-sm font-medium text-gray-700 focus:bg-purple-50 focus:text-purple-800'>
 													<Pencil className='h-3.5 w-3.5 text-purple-600' />
 													Edit
